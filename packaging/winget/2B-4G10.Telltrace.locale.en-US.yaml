@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
-# Written by packaging/update_packages.py for Telltrace 4.0.2-beta.
+# Written by packaging/update_packages.py for Telltrace 4.0.3-beta.
 
 PackageIdentifier: 2B-4G10.Telltrace
-PackageVersion: 4.0.2-beta
+PackageVersion: 4.0.3-beta
 PackageLocale: en-US
 Publisher: 2B-4G10
 PublisherUrl: https://github.com/2B-4G10
@@ -22,6 +22,6 @@ Tags:
   - privacy
   - security
   - spyware
-ReleaseNotesUrl: https://github.com/Dream1Works/Telltrace/releases/tag/gui-v4.0.2-beta
+ReleaseNotesUrl: https://github.com/Dream1Works/Telltrace/releases/tag/gui-v4.0.3-beta
 ManifestType: defaultLocale
 ManifestVersion: 1.10.0
