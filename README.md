@@ -15,8 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dream1Works/Telltrace/releases/latest"><img src="https://img.shields.io/github/v/release/Dream1Works/Telltrace?style=for-the-badge&label=download&logo=github&color=2ea44f" alt="Latest release"></a>
-  <a href="https://github.com/Dream1Works/Telltrace/releases"><img src="https://img.shields.io/github/downloads/Dream1Works/Telltrace/total?style=for-the-badge&label=downloads&color=0969da" alt="Total downloads"></a>
+  <img src="https://img.shields.io/badge/Mac_App_Store-coming_soon-0071e3?style=for-the-badge&logo=apple&logoColor=white" alt="Mac App Store: coming soon">
   <a href="EULA.md"><img src="https://img.shields.io/badge/license-EULA-orange?style=for-the-badge" alt="License: Telltrace EULA"></a>
 </p>
 
@@ -24,38 +23,16 @@
   <img src="images/setup.png" width="80%" alt="Telltrace's Setup screen">
 </p>
 
-## ⬇️ Download
+## ⬇️ Get Telltrace
 
-<table align="center">
-  <tr>
-    <th width="50%"><img src="https://cdn.simpleicons.org/apple/000000/ffffff" width="18" height="18" alt=""> Mac</th>
-    <th width="50%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" width="18" height="18" alt=""> Windows</th>
-  </tr>
-  <tr>
-    <td>macOS 13 Ventura or newer, Apple silicon</td>
-    <td>Windows 10 or 11, 64-bit</td>
-  </tr>
-  <tr>
-    <td>
-      <b>Coming to the Mac App Store.</b><br>
-      MVT comes built in, and the App Store keeps it up to date.
-      There is no Mac download here.
-    </td>
-    <td>
-      1. Download <code>Telltrace-for-Windows-….zip</code> from
-      <a href="https://github.com/Dream1Works/Telltrace/releases/latest">the latest release</a>.<br>
-      2. Unzip it anywhere: Documents, the Desktop or a USB drive.<br>
-      3. Double-click <b>Telltrace.exe</b>. Nothing is installed.
-    </td>
-  </tr>
-</table>
+<img src="https://cdn.simpleicons.org/apple/000000/ffffff" width="18" height="18" alt=""> **Coming to the Mac App Store.** macOS 13 Ventura or newer, Apple silicon.
+MVT comes built in, and the App Store keeps it up to date.
 
-Check a download against `SHA256SUMS.txt` in its release if you want to be
-sure it is the real one.
+Telltrace is only available from the Mac App Store. There are no downloads here.
 
 ## 🚀 Get started
 
-1. Nothing to install: MVT is built into both apps.
+1. Nothing else to install: MVT is built into the app.
 2. **Indicators** → **Download All**. Indicators are lists of known spyware
    traces from [mvt-indicators](https://github.com/mvt-project/mvt-indicators),
    [Amnesty International](https://github.com/AmnestyTech/investigations) and
@@ -66,12 +43,8 @@ sure it is the real one.
 <summary><b>📱 Check an iPhone</b></summary>
 
 1. Connect the iPhone with a cable, unlock it, and tap **Trust** if it asks.
-2. Make an encrypted backup:
-   - **Mac:** select the iPhone in Finder, tick **Encrypt local backup**,
-     set a password and press **Back Up Now**.
-   - **Windows:** open **Back Up iPhone**, choose a folder, keep
-     **Encrypt the backup** on, set a password and press **Back Up**. It needs
-     Apple's **Apple Devices** app (or iTunes) installed.
+2. Make an encrypted backup: select the iPhone in Finder, tick
+   **Encrypt local backup**, set a password and press **Back Up Now**.
 3. Open **Decrypt Backup**, choose the backup and press **Decrypt**, then
    **Check Decrypted Backup**.
 4. Choose a **Results folder** and press **Run Check**.
@@ -88,7 +61,7 @@ back then.
 On the phone, turn on **Developer options**: tap **Build number** seven
 times in **Settings → About phone**.
 
-**Mac**, no cable needed:
+No cable needed:
 
 1. In **Developer options**, tap **Take bug report**, then **Full report**.
 2. When the phone says it's ready, tap the notification and send the .zip
@@ -96,15 +69,6 @@ times in **Settings → About phone**.
 3. Open **Get a Bug Report**, press **Check the Newest in Downloads**, then
    **Run Check**.
 
-**Windows**, with a cable:
-
-1. In **Developer options**, turn on **USB debugging**, connect the phone
-   and allow USB debugging for this computer.
-2. Open **Collect with AndroidQF**, choose a folder and press
-   **Open AndroidQF**. It opens in a window and asks a few questions.
-3. When it's done, press **Check the Newest Acquisition**, then **Run Check**.
-
-<p align="center"><img src="images/check-androidqf.png" width="80%" alt="Checking an AndroidQF acquisition"></p>
 </details>
 
 <details>
@@ -131,24 +95,12 @@ times in **Settings → About phone**.
 
 | | |
 |---|---|
-| 📲 **Get the data easily** | Check an Android phone from a bug report it makes itself (Mac), or back up an iPhone and collect from Android in the app (Windows). |
+| 📲 **Get the data easily** | Check an iPhone backup made in Finder, or an Android phone from a bug report it makes itself. |
 | 🧭 **Guided checks** | Every MVT check as a simple form, with live, color-coded output. |
 | 🛡️ **Fresh indicators** | Warns when indicators are a week old, and can update them before each check. |
 | 📊 **Clear results** | Alerts by severity, a timeline, and a report to share. |
 | 🔔 **Stays out of the way** | A notification when a long check ends. |
 | 🌗 **Light and dark** | Follows your system, or pick one. |
-
-<details>
-<summary><b>🪟 More about the Windows app</b></summary>
-
-- It starts through Python's own signed launcher, so Windows Security and
-  SmartScreen don't block it.
-- MVT is included. When a newer MVT is out, **Setup** offers **Update MVT**.
-- Settings and indicators live in the app folder's `Data` folder. To remove
-  the app, delete the folder.
-- `README.txt` in the folder covers Smart App Control and controlled folder
-  access.
-</details>
 
 ## ❤️ Support
 
@@ -165,8 +117,8 @@ license they were released under.
 MVT, the engine inside, is Copyright © 2021-2026 The MVT Authors under the
 [MVT License 1.1](LICENSE-MVT); its source is at
 [mvt-project/mvt](https://github.com/mvt-project/mvt). Credits for artwork
-and trademarks are in [NOTICE](NOTICE), and the Windows download lists every
-bundled component's license in `THIRD-PARTY-NOTICES.txt`.
+and trademarks are in [NOTICE](NOTICE), and the app lists every bundled
+component's license under **Licenses**.
 
 Telltrace (called MVT GUI before version 4.0.3) is an independent app. It
 is not affiliated with or endorsed by Amnesty International or the MVT
