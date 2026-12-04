@@ -1,14 +1,14 @@
 Telltrace End User License Agreement
 ====================================
 
-*Last updated: 30 November 2026*
+*Last updated: 4 December 2026*
 
 Copyright (c) 2026 2B-4G10. All rights reserved.
 
 This agreement ("EULA") is between you and 2B-4G10, trading as Dream1Works
-("the Licensor", "we"). It covers the Telltrace app for Mac and for
-Windows (named MVT GUI before version 4.0.3) in the compiled builds that
-the Licensor publishes, together with their documentation, updates and
+("the Licensor", "we"). It covers the Telltrace app for Mac (named
+MVT GUI before version 4.0.3) in the compiled builds that the Licensor
+publishes, together with their documentation, updates and
 in-app subscriptions ("the Software"), in every version released with
 this EULA. By installing or using the Software you accept this EULA. If you
 do not accept it, do not install or use the Software.
@@ -20,18 +20,17 @@ EULA under the MVT GUI License 1.0.
 
 1. Where the Software comes from
 
-   (a) The Mac app is distributed only through Apple's Mac App Store.
-       Section 9 also applies to it.
-   (b) The Windows app is distributed only through the releases page of
-       https://github.com/Dream1Works/Telltrace. Copies from anywhere else
-       are not licensed by us and may have been tampered with.
+   The Software is distributed only through Apple's Mac App Store, and
+   section 9 also applies to it. Copies from anywhere else are not
+   licensed by us and may have been tampered with. The Licensor no longer
+   distributes or updates the earlier Windows app; copies of it that were
+   already obtained stay under the terms they were released with.
 
 2. License grant
 
    The Licensor grants you a personal, non-exclusive, non-transferable,
    revocable license to install and run the Software on devices you own or
-   control, for any lawful purpose that meets section 5. For the Mac app,
-   this license is also limited to the devices and uses that Apple's
+   control, for any lawful purpose that meets section 5. This license is also limited to the devices and uses that Apple's
    Usage Rules in the Apple Media Services Terms and Conditions permit.
 
 3. Ownership and trademarks
@@ -76,28 +75,21 @@ EULA under the MVT GUI License 1.0.
 6. Third-party and open-source components
 
    The Software uses or contains components that are licensed by third
-   parties under their own terms, listed in THIRD-PARTY-NOTICES.txt and
-   NOTICE and shown in the app. They include MVT, the Mobile Verification
+   parties under their own terms, listed in NOTICE and shown in
+   the app. They include MVT, the Mobile Verification
    Toolkit, created by Amnesty International's Security Lab, Copyright (c)
    2021-2026 The MVT Authors, under the MVT License 1.1
-   (https://license.mvt.re/1.1/), as well as Python and, in the Windows
-   app, Qt and PySide6. Those components are not covered by sections 2 to
+   (https://license.mvt.re/1.1/), as well as Python. Those components are not covered by sections 2 to
    4, and nothing in this EULA limits the rights their licenses give you.
-   In particular:
-
-   (a) the source code of MVT is available at
-       https://github.com/mvt-project/mvt and https://pypi.org/project/mvt/;
-   (b) you may replace the Qt and PySide6 libraries with modified versions
-       and reverse engineer the Software as far as needed to debug such
-       modifications, as the GNU LGPL v3 allows; their source code is
-       available from https://www.qt.io/.
+   In particular, the source code of MVT is available at
+   https://github.com/mvt-project/mvt and https://pypi.org/project/mvt/.
 
    Telltrace is an independent product. It is not affiliated with or
    endorsed by Amnesty International or the MVT project.
 
-7. Telltrace Pro subscription (Mac app)
+7. Telltrace Pro subscription
 
-   (a) The Mac app is free to download. It includes one free phone check,
+   (a) The Software is free to download. It includes one free phone check,
        whose results show only the number of alerts found. Unlimited
        checks and full results need a Telltrace Pro subscription.
    (b) Telltrace Pro Yearly is an auto-renewing subscription sold by Apple
@@ -123,7 +115,7 @@ EULA under the MVT GUI License 1.0.
    The Software collects no personal data. Checks run on your own
    computer, and the Licensor does not receive anything about you, your
    computer or the phones you check. The Software only goes online to
-   download indicator files, to check for Windows updates, and, if you
+   download indicator files and, if you
    turn it on yourself, to look up file hashes on VirusTotal with your own
    API key. Details are in the Privacy Policy at
    https://github.com/Dream1Works/Telltrace/blob/main/PRIVACY.md.
@@ -173,9 +165,8 @@ EULA under the MVT GUI License 1.0.
 
 10. Updates
 
-   The Software may check for new versions: the Mac app through the App
-   Store, and the Windows app by contacting GitHub and verifying the
-   Licensor's digital signature on each update. The Licensor may provide
+   New versions of the Software are delivered through the App Store. The
+   Licensor may provide
    updates but has no duty to. Updates are covered by this EULA unless they
    come with their own terms.
 
