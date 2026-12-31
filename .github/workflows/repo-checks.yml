@@ -19,4 +19,4 @@ jobs:
   check:
     uses: 2B-4G10/2B-4G10/.github/workflows/repo-checks.yml@main
     with:
-      branch_policy: no-claude
+      branch_policy: random-hex
